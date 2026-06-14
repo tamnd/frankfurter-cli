@@ -1,0 +1,10 @@
+title       = "frankfurter"
+baseURL     = "https://frankfurter-cli.tamnd.com/"
+description = "CLI for Frankfurter ECB exchange rate API"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/frankfurter-cli"
